@@ -1,0 +1,767 @@
+product_id,product_name,price,cogs,category_id
+1,Apple AirPods 3rd Gen,199.99,78,1
+2,Apple AirPods Max,549.99,231,1
+3,Apple AirPods Pro,249.99,112.5,1
+4,Apple AirPods Pro 2nd Gen,249.99,17.5,1
+5,Apple AirPods Pro 2nd Generation,249.99,20,1
+6,Apple iMac 24-Inch,1299.99,585,1
+7,Apple iMac 27-Inch Retina,1799.99,324,1
+8,Apple iMac Pro,4999.99,400,1
+9,Apple iPad 10th Gen,449.99,135,1
+10,Apple iPad 9th Gen,329.99,39.6,1
+11,Apple iPad Air (5th Gen),649.99,156,1
+12,Apple iPad Air (5th Gen),599.99,120,1
+13,Apple iPad Pro (11-inch),799.99,232,1
+14,Apple iPad Pro 12.9-inch (4th Gen),999.99,210,1
+15,Apple iPad Pro 12.9-inch (5th Gen),1099.99,352,1
+16,Apple iPhone 12 Mini,699.99,210,1
+17,Apple iPhone 13 Mini,699.99,112,1
+18,Apple iPhone 14,799.99,208,1
+19,Apple iPhone 14 Pro,999.99,190,1
+20,Apple MacBook Air 2020,999.99,270,1
+21,Apple MacBook Air M1,999.99,220,1
+22,Philips Lamp,839.81,378.45,3
+23,Funskool RC Car,1287.6,818.64,5
+24,Philips Sofa,646.18,425.43,3
+25,Nike Hoodie,547.27,299.45,2
+26,Pedigree Cat Toy,1493.47,797.07,4
+27,HP Tablet,628.81,193.35,1
+28,Ikea Sofa,320.1,191.24,3
+29,Hasbro Action Figure,746.71,245.03,5
+30,Sony Keyboard,1985.34,859.57,1
+31,Adidas Sneakers,1319.69,526.03,2
+32,Hasbro Lego Set,266.33,120.89,5
+33,Philips Cookware,672.91,408.12,3
+34,Adidas Dumbbell,1759.98,819.09,6
+35,Hasbro Lego Set,228.41,159.63,5
+36,Adidas Dumbbell,438.62,189.85,6
+37,Pedigree Pet Bed,639.79,210.28,4
+38,Dell Camera,986.22,403.84,1
+39,Hasbro Board Game,1063.76,684.6,5
+40,Nike Cricket Bat,1929.69,1179.39,6
+41,Nike Dumbbell,1767.75,924.76,6
+42,Pedigree Leash,135.61,59.46,4
+43,Hasbro Lego Set,1220.75,825.99,5
+44,Nike Cricket Bat,414.61,125.86,6
+45,Prestige Lamp,948.4,604.8,3
+46,Sony Camera,1661.54,976.15,1
+47,Hasbro Board Game,886.86,574.42,5
+48,Adidas T-Shirt,1388.44,739.46,2
+49,Prestige Sofa,1843.46,835.32,3
+50,Hasbro RC Car,772.05,456.86,5
+51,Samsung Camera,1441.23,624.71,1
+52,Nike Treadmill,603.65,238.52,6
+53,Adidas Yoga Mat,783.02,535.49,6
+54,Hasbro Board Game,1886.42,922.76,5
+55,Nike Football,1494.18,500.26,6
+56,Adidas Shirt,578.73,292.13,2
+57,Pedigree Pet Bowl,424.12,296,4
+58,Hasbro Lego Set,1596.82,870.24,5
+59,Nike Sneakers,1138.22,383.42,2
+60,Pedigree Pet Bed,866.02,372.81,4
+61,Nike Football,1164.52,676.48,6
+62,Hasbro RC Car,1260.3,772.31,5
+63,Hasbro Lego Set,515.28,168.72,5
+64,Sony Camera,720.37,320.6,1
+65,Whiskas Leash,1276.48,438.97,4
+66,Funskool Board Game,1249.02,731.01,5
+67,Adidas Football,508.06,209.11,6
+68,Nike Jeans,1862.77,1038.82,2
+69,Ikea Lamp,1822.37,813.05,3
+70,Adidas Jeans,275.13,165.88,2
+71,Whiskas Pet Bed,982.13,382.12,4
+72,Funskool RC Car,1886.25,986.81,5
+73,Hasbro RC Car,1067.07,589.25,5
+74,Philips Lamp,230.23,88.7,3
+75,Prestige Sofa,912.2,551.57,3
+76,Pedigree Leash,1541.71,637.17,4
+77,Funskool Action Figure,1264.73,427.65,5
+78,Hasbro Board Game,1160.18,452.8,5
+79,Hasbro Lego Set,179.76,68.08,5
+80,Funskool Board Game,1408.38,665.19,5
+81,Adidas Yoga Mat,107.38,55.56,6
+82,Nike Dumbbell,1821.93,930.03,6
+83,Adidas Treadmill,1723.96,726.29,6
+84,Sony Tablet,989.23,639.19,1
+85,Adidas Jeans,368.69,190.96,2
+86,Samsung Laptop,1670.45,885.24,1
+87,Whiskas Pet Bed,1295.48,433.49,4
+88,Puma Jeans,275.76,110.98,2
+89,Adidas Cricket Bat,877,500.01,6
+90,Dell Keyboard,1477.99,871.3,1
+91,Puma Jeans,762.46,514.64,2
+92,Nike Sneakers,1788.39,1233.96,2
+93,Funskool Action Figure,1437.78,811.34,5
+94,Adidas Treadmill,865.99,314.29,6
+95,Funskool Lego Set,1751.82,815.93,5
+96,Funskool RC Car,61.47,42.38,5
+97,Whiskas Cat Toy,965.87,669.46,4
+98,Philips Table,288.55,99.62,3
+99,Nike Yoga Mat,1723.05,1142.5,6
+100,Adidas Sneakers,693.31,387.63,2
+101,Dell Tablet,593.99,344.73,1
+102,Hasbro Lego Set,1992.05,1260.5,5
+103,Nike Football,914.24,473.03,6
+104,Adidas Dumbbell,1525.9,728.52,6
+105,Sony Camera,515.88,204.93,1
+106,Philips Mixer,556.28,247.35,3
+107,Adidas Dumbbell,922.44,623.25,6
+108,Philips Sofa,1841.4,941.87,3
+109,Nike Hoodie,1043.5,530.02,2
+110,Ikea Mixer,110.1,71.08,3
+111,Samsung Headphones,1680.89,1037,1
+112,Funskool Board Game,740.42,501.94,5
+113,Ikea Mixer,585.21,406.51,3
+114,Samsung Laptop,1091.34,460.64,1
+115,Prestige Cookware,1350.42,838.63,3
+116,Adidas Shirt,1155.56,768.64,2
+117,Whiskas Leash,759.46,400.06,4
+118,Funskool Board Game,95.98,66.52,5
+119,Pedigree Pet Bed,1688.24,524.07,4
+120,Philips Sofa,1086.11,735.96,3
+121,Philips Cookware,552.03,318.76,3
+122,Funskool RC Car,413.97,128.55,5
+123,Nike Treadmill,875.11,269.9,6
+124,Ikea Chair,516.35,296.67,3
+125,Nike Sneakers,401.47,167.33,2
+126,Puma Hoodie,326.08,141.27,2
+127,Whiskas Dog Food,143.48,59.7,4
+128,Whiskas Pet Bowl,915.65,398.68,4
+129,Adidas Football,1210.85,409.1,6
+130,Whiskas Cat Toy,93.53,50.84,4
+131,Funskool Board Game,209.02,71.42,5
+132,Nike Yoga Mat,1753.09,913.29,6
+133,Puma T-Shirt,1637.57,825.02,2
+134,Ikea Sofa,1072.32,403.7,3
+135,Funskool RC Car,818.14,365.59,5
+136,Sony Monitor,377.06,208.03,1
+137,Hasbro Lego Set,1343.49,540.94,5
+138,Funskool Lego Set,1612.5,833.45,5
+139,Samsung Keyboard,1099.43,504.24,1
+140,Nike Yoga Mat,1746.38,1062.09,6
+141,Dell Laptop,977.38,625.46,1
+142,Nike Jacket,670.18,354.04,2
+143,Whiskas Pet Bed,1547.94,1023.62,4
+144,Funskool Action Figure,1526.74,794.92,5
+145,Funskool RC Car,377.05,144.37,5
+146,Nike Dumbbell,1807.15,713.32,6
+147,Nike Jacket,1242.67,667.96,2
+148,Funskool Board Game,253.61,146.6,5
+149,Ikea Mixer,1439.19,733.32,3
+150,Samsung Tablet,1493.26,582.84,1
+151,Funskool Puzzle,309.05,94.11,5
+152,Pedigree Dog Food,267.59,90.78,4
+153,Hasbro Board Game,683.33,299.43,5
+154,Whiskas Dog Food,1279.06,785.89,4
+155,Whiskas Dog Food,418.07,185.88,4
+156,Nike Hoodie,1032.89,588.49,2
+157,Adidas Shirt,489.33,215.64,2
+158,Nike Dumbbell,1269.56,479.33,6
+159,Ikea Lamp,286.75,89.85,3
+160,Hasbro RC Car,1771.44,827.44,5
+161,Whiskas Cat Toy,632.52,259.83,4
+162,Puma T-Shirt,547.64,357.22,2
+163,Hasbro Action Figure,1678.53,895.28,5
+164,Adidas Football,391.48,206.89,6
+165,Puma Jacket,1008.9,344.5,2
+166,Nike Jeans,1239.07,674.98,2
+167,HP Keyboard,1131.96,412.88,1
+168,Nike Shirt,75.57,47.57,2
+169,Ikea Sofa,1029.97,339.56,3
+170,Nike Hoodie,918.28,501.42,2
+171,Nike Treadmill,1448.54,730.9,6
+172,Sony Laptop,1664.24,565.51,1
+173,Adidas Yoga Mat,1759.48,934.8,6
+174,Samsung Keyboard,873.61,433.1,1
+175,Adidas Jeans,855.97,391.89,2
+176,Pedigree Dog Food,927.92,307.13,4
+177,Ikea Cookware,517.75,329.46,3
+178,Samsung Laptop,1409.46,825.09,1
+179,Prestige Lamp,780.02,407.39,3
+180,Nike Treadmill,1058.13,349.06,6
+181,Dell Tablet,1157.33,413.88,1
+182,Puma Hoodie,1128.26,646.61,2
+183,Dell Monitor,1410.19,540.92,1
+184,HP Headphones,1064.04,373.36,1
+185,Puma Hoodie,700.11,296.96,2
+186,Funskool Board Game,1189.16,719.4,5
+187,Sony Headphones,846.54,327.51,1
+188,Adidas Hoodie,392.97,227.07,2
+189,Puma Sneakers,141.42,66.25,2
+190,Whiskas Leash,420.55,238.87,4
+191,Prestige Mixer,855.97,331.76,3
+192,HP Headphones,1577.28,1019.38,1
+193,HP Headphones,1070.04,452.08,1
+194,Sony Headphones,176.45,114.78,1
+195,Funskool Board Game,96.41,33.9,5
+196,Nike Football,1051.92,349.35,6
+197,Hasbro Puzzle,77.55,37.74,5
+198,Philips Lamp,518.49,324.53,3
+199,Adidas Shirt,1074.03,675.05,2
+200,Pedigree Cat Toy,1090.52,570.32,4
+201,Nike Hoodie,309.69,195.41,2
+202,Samsung Smartwatch,981.29,390.65,1
+203,Pedigree Leash,1681.65,748.88,4
+204,HP Monitor,1243.31,545.21,1
+205,Funskool Lego Set,1399.67,502.62,5
+206,Hasbro Puzzle,1142.18,783.03,5
+207,Adidas Jeans,579.97,205.25,2
+208,Funskool Action Figure,1515.24,485.72,5
+209,Funskool Puzzle,407.4,210.89,5
+210,HP Laptop,760.87,429.69,1
+211,Hasbro Puzzle,1182.52,414.07,5
+212,Adidas Football,1125.23,724.04,6
+213,Puma Sneakers,702.2,358.92,2
+214,Funskool RC Car,1077.75,410.94,5
+215,Nike Dumbbell,1070.38,525.29,6
+216,Adidas Jacket,510.81,296.34,2
+217,Adidas T-Shirt,504.21,312.09,2
+218,Pedigree Cat Toy,1887.01,821.82,4
+219,Ikea Lamp,642.39,398.38,3
+220,Whiskas Leash,1209.82,640.11,4
+221,Puma Sneakers,990.45,547.84,2
+222,Adidas Jeans,1598.95,784.93,2
+223,Dell Tablet,592.54,258.43,1
+224,Philips Mixer,914.97,391.84,3
+225,Nike Dumbbell,104.44,66.91,6
+226,Pedigree Cat Toy,76.21,51.86,4
+227,Nike Treadmill,1268.84,532.2,6
+228,Nike Hoodie,412.59,126.82,2
+229,Puma Shirt,1977.59,966.48,2
+230,Pedigree Cat Toy,1541.11,793.36,4
+231,Sony Monitor,39.44,16.36,1
+232,HP Camera,1940.51,1133.33,1
+233,Nike Yoga Mat,808.31,382.58,6
+234,Nike Cricket Bat,41.88,13.17,6
+235,Ikea Cookware,437.99,286.52,3
+236,Hasbro RC Car,261.72,79.73,5
+237,Funskool Action Figure,1571.52,688.35,5
+238,Hasbro Lego Set,714.7,226.21,5
+239,Nike Treadmill,1819.85,1238.67,6
+240,Whiskas Dog Food,1447.76,631.98,4
+241,Puma Jacket,1342.19,762.02,2
+242,Pedigree Pet Bowl,1778.69,817.86,4
+243,Puma Jeans,1463.87,858.93,2
+244,Whiskas Leash,660.58,251.92,4
+245,Adidas Treadmill,958.98,501.19,6
+246,Dell Smartwatch,1053.16,620.58,1
+247,Adidas Dumbbell,1250.75,734.69,6
+248,Philips Chair,1351.31,410.85,3
+249,Adidas Jeans,144.58,97.1,2
+250,Funskool Lego Set,1778.08,720.97,5
+251,Dell Headphones,390.92,254.24,1
+252,Dell Smartwatch,1486.84,519.48,1
+253,Nike Football,916.94,467.23,6
+254,Adidas Shirt,1887.38,1117.42,2
+255,Prestige Table,1748.16,1129.45,3
+256,Adidas Jeans,1458.79,772.24,2
+257,Sony Tablet,1897.14,957.57,1
+258,Funskool Puzzle,1356.75,639.33,5
+259,Adidas Cricket Bat,73.7,50.96,6
+260,Nike Yoga Mat,1747.89,742.58,6
+261,Nike Treadmill,1076.05,729.6,6
+262,Adidas Sneakers,475.9,235.09,2
+263,Puma Sneakers,411.75,174.03,2
+264,Puma T-Shirt,1109.73,652.1,2
+265,Ikea Mixer,1112.45,612.06,3
+266,Samsung Tablet,284.51,169.27,1
+267,Funskool Puzzle,1412.81,428.3,5
+268,Pedigree Dog Food,740.78,430.03,4
+269,Ikea Sofa,1901.49,697.3,3
+270,Whiskas Leash,199.78,131.17,4
+271,Funskool RC Car,686.35,232.14,5
+272,Philips Table,474.01,172.72,3
+273,Prestige Chair,1989.18,756.06,3
+274,Ikea Cookware,419.84,194.17,3
+275,Adidas Jeans,1552.6,542.47,2
+276,Adidas Cricket Bat,188.01,95.99,6
+277,Adidas Cricket Bat,269.46,95.69,6
+278,Adidas Cricket Bat,366.26,124.9,6
+279,Sony Camera,1801.33,1229.23,1
+280,Whiskas Cat Toy,1416.57,627.4,4
+281,Philips Sofa,319.28,168.92,3
+282,Adidas Cricket Bat,1131.41,372.51,6
+283,Hasbro RC Car,863.27,273.53,5
+284,Puma Sneakers,1475.82,676.46,2
+285,Puma Jacket,1502.39,804.63,2
+286,Whiskas Pet Bed,1187.54,686.18,4
+287,Pedigree Leash,27.24,17.47,4
+288,Nike Treadmill,1635.69,1102.58,6
+289,Sony Laptop,450.34,205.18,1
+290,Whiskas Cat Toy,1478.72,579.49,4
+291,Nike Jeans,274.58,147.3,2
+292,Nike Treadmill,558.16,221.37,6
+293,Dell Monitor,124.52,63.59,1
+294,Adidas T-Shirt,33.9,22.99,2
+295,HP Headphones,1372.56,558.87,1
+296,Sony Monitor,266.2,150.41,1
+297,Prestige Chair,228.38,115.68,3
+298,Nike Football,32.86,17.75,6
+299,Dell Headphones,478.77,191.34,1
+300,Funskool RC Car,1265.09,667.9,5
+301,Adidas Dumbbell,1792.86,908.55,6
+302,Puma Sneakers,1213.57,778.05,2
+303,Samsung Smartwatch,420.02,275.91,1
+304,Nike Dumbbell,1201.78,450.5,6
+305,Funskool Board Game,1664.2,1038.67,5
+306,HP Camera,53.4,29.65,1
+307,Adidas Hoodie,1235.69,522.97,2
+308,Whiskas Pet Bowl,1119.84,626.02,4
+309,Pedigree Pet Bowl,848.53,498.44,4
+310,Nike Dumbbell,1043.53,462.51,6
+311,Puma Jacket,934.79,345.88,2
+312,Puma T-Shirt,1530.19,977.2,2
+313,Adidas Football,987.03,342.7,6
+314,Ikea Cookware,1768.7,1097.86,3
+315,Adidas Sneakers,655.24,344.91,2
+316,Adidas Jeans,1667.69,748.69,2
+317,Hasbro Puzzle,526.48,334.43,5
+318,Pedigree Cat Toy,263.33,167.11,4
+319,Samsung Camera,1074.23,418.58,1
+320,Adidas Yoga Mat,659.02,261.51,6
+321,Adidas Dumbbell,1370.65,896.86,6
+322,Ikea Cookware,1245.29,582.4,3
+323,Whiskas Cat Toy,1998.04,1331.09,4
+324,Dell Tablet,1757.82,883.5,1
+325,Whiskas Leash,1746.4,1070.56,4
+326,Adidas Dumbbell,1477.77,823.31,6
+327,Puma Shirt,580.76,209.71,2
+328,Adidas Dumbbell,1061.18,328.34,6
+329,Hasbro RC Car,842.09,526.76,5
+330,Nike Sneakers,595.48,343.37,2
+331,Adidas Football,1812.73,807.17,6
+332,Nike Dumbbell,1216.73,702.02,6
+333,Ikea Mixer,1042.27,478.75,3
+334,Adidas Cricket Bat,383.31,255.68,6
+335,Nike Cricket Bat,1552.8,1033.49,6
+336,Ikea Mixer,573.97,364.22,3
+337,Hasbro Puzzle,1985.35,1361.89,5
+338,Adidas Hoodie,446.96,204.23,2
+339,Funskool Action Figure,348.85,199.64,5
+340,Hasbro Action Figure,133.46,92.08,5
+341,Adidas Jacket,72.44,32.37,2
+342,Puma Shirt,1053.07,403.61,2
+343,Philips Lamp,1331.27,909.02,3
+344,Samsung Camera,206.86,126.93,1
+345,Dell Tablet,1069.99,540.79,1
+346,Nike Cricket Bat,1519.66,818.48,6
+347,Philips Sofa,1253.19,673.1,3
+348,Hasbro RC Car,1348.77,413.6,5
+349,Hasbro Action Figure,54.44,24.89,5
+350,HP Tablet,1779.21,1134.12,1
+351,Philips Chair,623.82,270.54,3
+352,Adidas Jeans,1856.72,1082.78,2
+353,Adidas Hoodie,814.24,394.69,2
+354,Sony Headphones,1086.4,644.7,1
+355,Adidas Jacket,930.62,497.02,2
+356,Funskool RC Car,888.57,430.84,5
+357,Adidas Treadmill,1435.37,912.07,6
+358,Adidas Jeans,55.35,26.93,2
+359,Philips Table,109.58,42.91,3
+360,Philips Sofa,205.47,141.77,3
+361,Funskool RC Car,357.12,141.3,5
+362,Funskool Lego Set,1153.45,406.28,5
+363,Funskool Lego Set,551.59,272.29,5
+364,HP Camera,1778.54,921.49,1
+365,Ikea Cookware,1501.7,729.82,3
+366,Adidas Football,203.57,95.44,6
+367,Sony Headphones,636.47,251.14,1
+368,Pedigree Pet Bed,434.95,188.59,4
+369,Philips Chair,359.16,183.3,3
+370,Philips Lamp,1153.74,553.74,3
+371,Samsung Smartwatch,211.07,91.51,1
+372,Funskool Lego Set,693.2,459.84,5
+373,Ikea Cookware,1908.69,1330.84,3
+374,Philips Cookware,156.57,102.72,3
+375,Funskool Puzzle,1725.24,1128.81,5
+376,Adidas Cricket Bat,1003.29,338.58,6
+377,Pedigree Pet Bed,1265.96,661.46,4
+378,Hasbro Action Figure,1471.64,646.36,5
+379,Dell Camera,772.05,419.85,1
+380,Sony Tablet,62.59,36.03,1
+381,Philips Mixer,1596.22,762.85,3
+382,Adidas Hoodie,494.87,267.62,2
+383,Samsung Smartwatch,1206.61,583.48,1
+384,Nike Football,89.5,57.06,6
+385,Funskool Puzzle,1743.86,846.48,5
+386,Sony Keyboard,1189.41,518.63,1
+387,Pedigree Pet Bowl,234.67,134.83,4
+388,Prestige Mixer,1877,684.93,3
+389,Pedigree Pet Bowl,866.19,540.96,4
+390,Adidas Cricket Bat,697.92,384.83,6
+391,Adidas Jeans,778.44,461.18,2
+392,Samsung Tablet,1045.36,653.29,1
+393,Samsung Headphones,1153.41,741.31,1
+394,Prestige Sofa,64.64,38.48,3
+395,Hasbro Board Game,1657.17,843.45,5
+396,Samsung Tablet,1679.37,705.51,1
+397,Dell Smartwatch,1916.45,1006.6,1
+398,Pedigree Dog Food,1309.88,774.02,4
+399,Nike Football,1398.61,634.38,6
+400,Hasbro Puzzle,1814.61,1194.61,5
+401,Pedigree Dog Food,1899.76,574.23,4
+402,Funskool Action Figure,1155.37,610.29,5
+403,Philips Sofa,1941.53,850.49,3
+404,Ikea Mixer,1548.52,579.42,3
+405,Nike Shirt,50.87,28.77,2
+406,Dell Monitor,536.28,192.25,1
+407,Ikea Table,881.87,344.94,3
+408,Adidas Sneakers,1667.3,793.1,2
+409,Prestige Sofa,1139.04,573.99,3
+410,Hasbro Lego Set,68.14,21.98,5
+411,HP Camera,812.01,462.43,1
+412,Hasbro Action Figure,623.57,260.58,5
+413,Whiskas Dog Food,719.09,292.15,4
+414,Hasbro Board Game,1562.28,646.12,5
+415,Pedigree Leash,1029.34,641.55,4
+416,Samsung Keyboard,1278.7,603.42,1
+417,Nike Treadmill,1720.75,755.94,6
+418,Adidas Football,957.21,593.49,6
+419,Adidas Jacket,1743.83,767.13,2
+420,Ikea Sofa,91.02,52.14,3
+421,Samsung Tablet,1355.51,758.98,1
+422,Funskool Puzzle,147.27,76.63,5
+423,Pedigree Pet Bowl,1807.57,1159.7,4
+424,Nike Treadmill,1227.44,381.32,6
+425,Dell Tablet,1608.03,670.53,1
+426,Pedigree Pet Bed,771.84,489.52,4
+427,Adidas Sneakers,1098.07,525.82,2
+428,Pedigree Pet Bowl,1341.06,872.6,4
+429,Funskool Action Figure,1033.38,530.98,5
+430,Philips Sofa,655.68,388.85,3
+431,Whiskas Dog Food,1558.72,834.15,4
+432,Nike Hoodie,1165.88,402.35,2
+433,Philips Cookware,1470,733.95,3
+434,Funskool Lego Set,1250.77,440.59,5
+435,Whiskas Pet Bed,1645.22,609.48,4
+436,Samsung Keyboard,158.36,105.78,1
+437,Nike Shirt,317.78,116.25,2
+438,Samsung Smartwatch,1829.16,1187.54,1
+439,Hasbro Board Game,1916.16,685.69,5
+440,Hasbro Board Game,696.46,435.54,5
+441,HP Monitor,553.68,271.01,1
+442,Dell Laptop,966.36,407.25,1
+443,Puma Jeans,1775.88,1110.07,2
+444,Prestige Cookware,1864.98,1054.58,3
+445,Funskool Board Game,370.57,131.33,5
+446,Pedigree Dog Food,527.35,172.86,4
+447,Whiskas Pet Bed,65.83,35.52,4
+448,Puma Jacket,1346,632.69,2
+449,Dell Keyboard,1204.12,576.32,1
+450,Nike Yoga Mat,350.39,209.51,6
+451,Samsung Smartwatch,508.64,260.99,1
+452,Ikea Sofa,681.85,421.66,3
+453,Puma Sneakers,428.96,235.77,2
+454,Ikea Chair,657.58,351.4,3
+455,Adidas Cricket Bat,1822.09,951.97,6
+456,Ikea Lamp,1997.45,693.98,3
+457,Ikea Mixer,1081.21,634.99,3
+458,Adidas Shirt,113.18,64.7,2
+459,Nike Treadmill,761.17,436.2,6
+460,Adidas Football,1227.55,775.35,6
+461,Philips Chair,1260.51,636.28,3
+462,Nike Treadmill,484.97,213.43,6
+463,Dell Laptop,815.42,340.4,1
+464,Adidas Shirt,196.55,63.04,2
+465,Ikea Table,999.6,685.66,3
+466,Adidas Cricket Bat,1503.69,731.96,6
+467,Ikea Sofa,1531.31,581.37,3
+468,Hasbro RC Car,1768.59,1179.76,5
+469,Nike Cricket Bat,1321.44,681.51,6
+470,Samsung Tablet,41.17,21.1,1
+471,Samsung Smartwatch,1776.46,1188.72,1
+472,Prestige Lamp,677.19,328.2,3
+473,Nike Yoga Mat,672.05,346.63,6
+474,Funskool Board Game,23.89,15.96,5
+475,Ikea Chair,1383.73,698.99,3
+476,Philips Chair,1197.33,474.04,3
+477,Funskool Puzzle,1512.85,774.09,5
+478,Ikea Chair,1453.75,654.57,3
+479,HP Camera,477.77,284.29,1
+480,Sony Tablet,1181.03,752.91,1
+481,Adidas Football,1416.08,498.92,6
+482,Samsung Smartwatch,45.85,17.98,1
+483,Whiskas Pet Bed,409.86,279.52,4
+484,Funskool Board Game,290.18,99.9,5
+485,Adidas Cricket Bat,1344.48,684.37,6
+486,Adidas Dumbbell,1152.01,795.9,6
+487,Funskool Board Game,99.57,55.26,5
+488,Nike Treadmill,1909.63,827.3,6
+489,Sony Monitor,1932.69,583.68,1
+490,Puma Shirt,344.49,159.4,2
+491,Sony Laptop,781.83,306.27,1
+492,Adidas Treadmill,1386.52,449.66,6
+493,Nike Hoodie,853.48,542.89,2
+494,Nike Football,1416.92,439.41,6
+495,Dell Keyboard,601.3,282.08,1
+496,Dell Tablet,338.06,227.68,1
+497,Prestige Sofa,1494.21,845.93,3
+498,Adidas Football,742.19,469.64,6
+499,Samsung Tablet,831.17,319.5,1
+500,Adidas Shirt,94.35,62.27,2
+501,Whiskas Cat Toy,245.49,103.34,4
+502,Adidas Cricket Bat,1743.15,1151.86,6
+503,Funskool RC Car,1208.37,626.47,5
+504,Adidas Jacket,1208.67,662.2,2
+505,Whiskas Pet Bowl,1410.97,698.71,4
+506,Funskool Puzzle,1546.92,845.56,5
+507,Samsung Tablet,285.03,180.59,1
+508,Funskool Board Game,613.51,339.23,5
+509,Adidas Shirt,372.92,252.16,2
+510,Adidas Football,1329.87,437,6
+511,Philips Cookware,1175.71,666.22,3
+512,Nike Hoodie,1761.67,610.59,2
+513,Ikea Sofa,1982.24,608.05,3
+514,Nike Jacket,1088.93,560.53,2
+515,Adidas Cricket Bat,1716.12,768.12,6
+516,Pedigree Dog Food,1219.63,640.88,4
+517,Hasbro Lego Set,877.57,568.43,5
+518,Puma Jacket,1925.87,895.27,2
+519,Funskool Board Game,1366.14,627.87,5
+520,Funskool RC Car,1053.72,601.47,5
+521,Pedigree Pet Bed,806.08,533.88,4
+522,Adidas Cricket Bat,211.95,96.54,6
+523,Adidas Dumbbell,998.61,505.55,6
+524,Adidas Sneakers,1816.46,912.71,2
+525,Samsung Laptop,529.61,228.42,1
+526,Nike Cricket Bat,675.01,324.15,6
+527,Nike Yoga Mat,1549.37,564.27,6
+528,Sony Camera,513.9,334.23,1
+529,Philips Lamp,1848.17,1068.14,3
+530,Prestige Sofa,1810.73,648.72,3
+531,Pedigree Dog Food,716.27,449.24,4
+532,Nike Sneakers,1197.03,709.54,2
+533,Puma Hoodie,1345.82,871.89,2
+534,Nike Hoodie,1487.58,470.64,2
+535,HP Headphones,169.19,74.22,1
+536,Philips Cookware,753.89,302.56,3
+537,Funskool Action Figure,470.59,206.82,5
+538,Hasbro Puzzle,1604.63,1111.98,5
+539,Whiskas Pet Bed,1596.02,1071.79,4
+540,Whiskas Pet Bed,838.76,293.04,4
+541,Adidas Jeans,69.52,36.48,2
+542,Hasbro Puzzle,1834.83,978.06,5
+543,HP Keyboard,1199.91,543.59,1
+544,Philips Chair,1277.28,715.78,3
+545,Dell Tablet,986.86,435.48,1
+546,Prestige Mixer,1302.39,864.88,3
+547,Adidas Football,1539.53,842.49,6
+548,Nike Treadmill,1556.7,555.93,6
+549,Philips Lamp,1479.95,1018.61,3
+550,Puma T-Shirt,649.33,375.47,2
+551,HP Keyboard,892.79,438.86,1
+552,HP Headphones,1214.66,655.6,1
+553,Philips Chair,1990.68,1227.63,3
+554,Philips Sofa,627.37,405.64,3
+555,Hasbro Puzzle,22.74,14.36,5
+556,Hasbro Lego Set,1450.24,647.22,5
+557,Puma Hoodie,1507.1,860.63,2
+558,Adidas Yoga Mat,1629.85,957.56,6
+559,Nike Yoga Mat,1287.15,546.29,6
+560,Dell Tablet,1303.87,823.83,1
+561,Funskool Puzzle,289.76,187.02,5
+562,Whiskas Pet Bed,961.8,465.43,4
+563,Sony Camera,624.96,291.02,1
+564,Whiskas Pet Bowl,1710.51,1085.63,4
+565,Philips Sofa,1577.17,819.47,3
+566,Puma Hoodie,1013.48,675.13,2
+567,Funskool Lego Set,1135.03,359.4,5
+568,Samsung Tablet,341.99,213.59,1
+569,Adidas Football,643.7,288.82,6
+570,Nike Dumbbell,134.64,78.38,6
+571,Nike Jeans,1129.38,446.69,2
+572,Sony Tablet,1765.26,759.64,1
+573,Puma T-Shirt,1624.7,678.63,2
+574,Sony Smartwatch,1694.48,846.88,1
+575,Puma Sneakers,1848.79,1204.96,2
+576,Nike Sneakers,383.22,120.19,2
+577,Hasbro Puzzle,1983.79,1029.82,5
+578,HP Keyboard,1089.93,403.32,1
+579,Hasbro RC Car,1108.75,764.3,5
+580,Whiskas Dog Food,1212,418.83,4
+581,Nike Football,1751.13,1169.91,6
+582,Hasbro RC Car,634.83,278.48,5
+583,Nike Cricket Bat,273.77,118.11,6
+584,Nike Sneakers,1282.64,532.4,2
+585,Philips Mixer,1970.41,854.94,3
+586,Sony Monitor,914.26,521.36,1
+587,HP Tablet,1420.66,889.23,1
+588,Hasbro Action Figure,869.01,293.52,5
+589,Philips Chair,495.8,312.3,3
+590,Nike Jeans,367.62,257.02,2
+591,Funskool Board Game,871.15,500.28,5
+592,Adidas Football,1748.89,584.76,6
+593,Nike Hoodie,939.83,477.4,2
+594,HP Headphones,1531.58,862.23,1
+595,Ikea Lamp,1314,753.15,3
+596,Ikea Table,1707.96,772.04,3
+597,Funskool RC Car,409.93,205.94,5
+598,Adidas Dumbbell,1430.07,838.76,6
+599,Pedigree Cat Toy,747.97,350.25,4
+600,Adidas Jeans,1329.25,632.23,2
+601,HP Tablet,622.55,228.37,1
+602,Pedigree Leash,82.64,33.18,4
+603,Dell Camera,1271.06,707.83,1
+604,Pedigree Pet Bowl,1594.41,1015.77,4
+605,Prestige Lamp,115.5,71.56,3
+606,Adidas Cricket Bat,506.01,347.39,6
+607,Funskool Puzzle,737.49,481.67,5
+608,Adidas Shirt,1553.81,946.88,2
+609,Sony Headphones,891.47,346.79,1
+610,Pedigree Pet Bowl,1610.71,638.19,4
+611,Adidas Yoga Mat,165.84,76.07,6
+612,Funskool Lego Set,114.32,70.82,5
+613,Dell Tablet,1217.95,809.97,1
+614,Adidas Treadmill,1248.03,625.47,6
+615,Sony Tablet,801.97,377.36,1
+616,Pedigree Pet Bowl,1011.82,422.4,4
+617,Philips Cookware,302.1,93.87,3
+618,Philips Sofa,1795.1,1154.65,3
+619,Adidas Jeans,1184.76,392.54,2
+620,Whiskas Pet Bed,717.73,322.49,4
+621,Nike Yoga Mat,705.8,266.78,6
+622,Philips Mixer,1410.65,566.09,3
+623,Nike Cricket Bat,694.09,434.57,6
+624,Funskool Lego Set,1046.71,594.56,5
+625,Adidas Sneakers,604.55,379.68,2
+626,Whiskas Leash,1135.18,443.81,4
+627,Nike Dumbbell,1861.76,957.65,6
+628,Samsung Laptop,1089.14,344.52,1
+629,Funskool Board Game,1469.27,955.14,5
+630,Pedigree Pet Bed,1416.19,475.04,4
+631,Philips Chair,851.15,568.54,3
+632,Pedigree Dog Food,1141.44,496.19,4
+633,Whiskas Cat Toy,1389,504.47,4
+634,Funskool Lego Set,1044.27,360.65,5
+635,Adidas Football,767.72,472.23,6
+636,Samsung Laptop,996.92,327.65,1
+637,Samsung Monitor,914.81,470.48,1
+638,Philips Lamp,818.76,384.32,3
+639,Nike Jacket,1284.25,793.76,2
+640,Puma T-Shirt,1622.97,761.79,2
+641,Adidas T-Shirt,1618.02,685.11,2
+642,Adidas Jacket,265.94,93,2
+643,Adidas Treadmill,413.63,208.69,6
+644,Puma Jacket,1899.02,697.97,2
+645,Ikea Cookware,1458.86,600.13,3
+646,Dell Keyboard,1590.79,1004.16,1
+647,Funskool Puzzle,748.36,469.4,5
+648,Prestige Cookware,669.71,378.56,3
+649,Philips Cookware,1176.54,482.98,3
+650,Nike Treadmill,1763.31,1176.82,6
+651,Adidas Dumbbell,214.49,143.4,6
+652,Pedigree Pet Bowl,116.23,73.4,4
+653,Sony Camera,690.24,317.53,1
+654,Nike Shirt,504.64,199.33,2
+655,Whiskas Dog Food,1901.24,603.53,4
+656,Adidas Shirt,1089.97,588.58,2
+657,Nike T-Shirt,1113.12,462.14,2
+658,Puma Jacket,1678.93,692.71,2
+659,Whiskas Leash,795.21,279.87,4
+660,Hasbro Action Figure,42.86,13.76,5
+661,Pedigree Cat Toy,1887.49,1073.04,4
+662,Philips Table,1708.28,1038.2,3
+663,Samsung Camera,540.31,228.93,1
+664,Puma T-Shirt,1301.21,715.76,2
+665,Nike Treadmill,321.33,136.14,6
+666,Adidas Dumbbell,1157.11,680.83,6
+667,Dell Headphones,146.83,94.37,1
+668,Nike Dumbbell,1688.92,515.66,6
+669,Prestige Table,116.24,39.97,3
+670,Whiskas Cat Toy,935.69,620.43,4
+671,Funskool Action Figure,501.63,329.17,5
+672,Ikea Sofa,1438.76,498.18,3
+673,Hasbro RC Car,434.5,217.53,5
+674,Ikea Chair,589.94,398.15,3
+675,Nike Football,850.51,279.58,6
+676,Puma Hoodie,585.64,187.35,2
+677,Philips Mixer,1275,666.7,3
+678,Nike T-Shirt,77.82,48.78,2
+679,Pedigree Cat Toy,1115.72,558.28,4
+680,Nike T-Shirt,100.85,43.45,2
+681,Prestige Mixer,74.99,30.82,3
+682,Puma T-Shirt,825.43,463.45,2
+683,Adidas Dumbbell,850.5,292.54,6
+684,Adidas Dumbbell,800.73,360.93,6
+685,Adidas Yoga Mat,1871.29,783.71,6
+686,Hasbro RC Car,897.91,274.77,5
+687,Dell Laptop,142.77,78.24,1
+688,Funskool RC Car,1145.32,382.76,5
+689,Hasbro RC Car,820.19,409.52,5
+690,Pedigree Dog Food,56.5,37.39,4
+691,Adidas Cricket Bat,340.53,102.26,6
+692,Dell Headphones,402.15,277.27,1
+693,Pedigree Leash,1487.83,717.82,4
+694,Pedigree Pet Bed,1895.41,640.24,4
+695,Adidas Sneakers,361.28,184,2
+696,Prestige Chair,240.96,74.32,3
+697,Hasbro Puzzle,1127.26,555.43,5
+698,Nike T-Shirt,1308.28,606.09,2
+699,Hasbro Puzzle,1275.43,750.86,5
+700,Funskool Puzzle,1179.19,790.14,5
+701,Whiskas Dog Food,1346.42,821.03,4
+702,Sony Monitor,1370.34,522.94,1
+703,Funskool Puzzle,1138.47,650.84,5
+704,Sony Headphones,541.98,210.17,1
+705,Puma T-Shirt,362.43,184.18,2
+706,Nike Dumbbell,802.57,336.96,6
+707,HP Laptop,1140.3,795.45,1
+708,Hasbro Action Figure,1742.45,776.97,5
+709,Puma Hoodie,341.07,170.23,2
+710,Adidas Yoga Mat,1317.21,850.33,6
+711,Hasbro Puzzle,754.38,504.83,5
+712,Prestige Sofa,1330.06,830.9,3
+713,Prestige Chair,1927.73,695.07,3
+714,Nike Treadmill,252.54,140.46,6
+715,Nike Sneakers,1011.95,570.42,2
+716,Funskool Lego Set,687.24,320.14,5
+717,Pedigree Leash,1130.74,424.17,4
+718,Adidas Dumbbell,1283.61,407.45,6
+719,Funskool Puzzle,265.86,85.2,5
+720,Funskool Lego Set,1660.05,599.16,5
+721,Whiskas Cat Toy,1390.69,694.68,4
+722,Adidas Jacket,482.06,203.67,2
+723,Nike Sneakers,295.45,144.48,2
+724,Samsung Tablet,1143.41,753.31,1
+725,HP Smartwatch,1382.08,790.14,1
+726,Whiskas Pet Bowl,527.3,356.83,4
+727,Puma T-Shirt,1976.82,1344.02,2
+728,Dell Smartwatch,323.26,195.42,1
+729,Hasbro Board Game,1262.64,484.63,5
+730,Adidas Football,662.72,411.77,6
+731,Nike Treadmill,1918.82,713.43,6
+732,Whiskas Dog Food,1713.47,653,4
+733,Adidas Football,1061.89,471.21,6
+734,Adidas Cricket Bat,920.74,371.29,6
+735,Philips Chair,57.33,25.74,3
+736,Adidas Hoodie,619.91,320.23,2
+737,Dell Smartwatch,1934.39,613.49,1
+738,Dell Smartwatch,961.65,608.51,1
+739,Sony Headphones,696.53,222.64,1
+740,Ikea Sofa,1533.29,794.03,3
+741,Adidas Sneakers,217.02,88.84,2
+742,Hasbro Puzzle,810.3,385.76,5
+743,Hasbro Action Figure,1522.3,496.54,5
+744,Adidas Football,500.63,217.61,6
+745,Prestige Mixer,315.93,162.49,3
+746,Nike Hoodie,1508.7,580.71,2
+747,Funskool RC Car,1921.66,952.7,5
+748,Prestige Cookware,1324.46,594.36,3
+749,Nike T-Shirt,881.19,612.18,2
+750,Prestige Sofa,1251.52,817.67,3
+751,Adidas Treadmill,563.25,171.89,6
+752,Philips Table,1746.15,792.8,3
+753,Hasbro Lego Set,1865.13,650.45,5
+754,Funskool Action Figure,1019.95,347.76,5
+755,Nike Football,965.46,615.42,6
+756,Funskool Lego Set,1072.03,390.7,5
+757,Prestige Cookware,765.79,317.71,3
+758,Whiskas Pet Bowl,724.51,400.62,4
+759,Samsung Tablet,377.22,254.01,1
+760,Pedigree Pet Bowl,1916.9,941.24,4
+761,Dell Smartwatch,1096.94,538.5,1
+762,Nike Treadmill,1704.3,1103.95,6
+763,Prestige Lamp,1390.28,565.98,3
+764,Pedigree Leash,548.89,177.39,4
+765,Hasbro RC Car,1475.99,1007.27,5
+766,Pedigree Cat Toy,791.12,385.32,4
